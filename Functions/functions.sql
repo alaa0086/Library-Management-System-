@@ -90,14 +90,3 @@ ORDER BY object_name;
 
 
 
-
-
-SELECT FN_MOST_BORROWED_BOOK()
-FROM dual;
-
-
-
--- SELECT object_name, status
--- FROM user_objects
--- WHERE object_type = 'FUNCTION'
--- ORDER BY object_name;
